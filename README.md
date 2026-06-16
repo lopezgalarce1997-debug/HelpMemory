@@ -61,10 +61,21 @@ npx.cmd eas-cli@latest build -p android --profile production
 
 El archivo `.aab` es el formato correcto para subir a Google Play Console.
 
-## Builds generados
+## Builds
 
-- APK personal 1.9.0: https://expo.dev/artifacts/eas/b0wxhRF4xifB-QSZog_IUZo0d6_mI-PHAm-UhqZ_710.apk
-- AAB oficial 1.9.0: https://expo.dev/artifacts/eas/zJu8BczeR1SiUy0hojCta7muzZh59ryMrJnNrOj0C9g.aab
+Los builds APK/AAB se generan con EAS Build y no se publican en este repositorio.
+
+Para generar una APK personal:
+
+```powershell
+npx.cmd eas-cli@latest build -p android --profile preview
+```
+
+Para generar el AAB oficial de Google Play:
+
+```powershell
+npx.cmd eas-cli@latest build -p android --profile production
+```
 
 ## Identidad Android
 
@@ -74,4 +85,3 @@ El archivo `.aab` es el formato correcto para subir a Google Play Console.
 - VersionCode: `10`
 
 Despues de publicar en Google Play, no se debe cambiar el package.
-
