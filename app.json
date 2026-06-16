@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Help Memory",
+    "slug": "help-memory-smoke-apk",
+    "owner": "bladimirlopez",
+    "version": "1.9.0",
+    "icon": "./assets/images/app-icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.bladimir.helpmemory",
+      "versionCode": 10,
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM",
+        "USE_EXACT_ALARM",
+        "VIBRATE",
+        "WAKE_LOCK"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/app-icon.png",
+        "backgroundColor": "#130A24"
+      }
+    },
+    "scheme": "helpmemory",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./assets/sounds/alarma1.mp3"
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9c3efb54-d76f-4df2-b66a-2c8115dce5dd"
+      }
+    }
+  }
+}

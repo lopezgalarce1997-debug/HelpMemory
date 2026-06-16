@@ -1,0 +1,16 @@
+Carpeta lista para GitHub: HelpMemory
+
+Antes de subir:
+1. Abrir esta carpeta en VS Code.
+2. Ejecutar npm.cmd install.
+3. Ejecutar npx.cmd tsc --noEmit.
+4. Revisar README.md.
+5. Crear repositorio en GitHub.
+6. Subir los archivos de esta carpeta.
+
+No subir:
+- node_modules
+- dist
+- .expo
+- archivos .log
+
